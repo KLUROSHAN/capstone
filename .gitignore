@@ -1,0 +1,20 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Load-test run artifacts (per-job Locust CSVs / logs)
+backend/runs/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+
+# External vulnerable-app clone (used as a local security-scan target, not our code)
+juice-shop/
+
+# Machine-local Claude settings
+.claude/settings.local.json
