@@ -114,3 +114,232 @@ th { color: var(--muted); font-weight: 600; }
 .metrics { display: flex; gap: 24px; flex-wrap: wrap; }
 .metric .label { font-size: 12px; color: var(--muted); }
 .metric .val { font-size: 20px; font-weight: 700; }
+
+/* ====================================================================== */
+/*  Engine 2 - security scanning UI                                        */
+/* ====================================================================== */
+
+.tabs {
+  display: flex;
+  gap: 6px;
+  margin: 0 0 18px;
+  border-bottom: 1px solid #263349;
+}
+.tabs button {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #93a1b5;
+  font: inherit;
+  font-size: 14px;
+  padding: 10px 16px;
+  cursor: pointer;
+  margin-bottom: -1px;
+}
+.tabs button:hover { color: #e6edf7; }
+.tabs button.active {
+  color: #e6edf7;
+  border-bottom-color: #4f8cff;
+}
+
+/* mode selector ------------------------------------------------------- */
+.modes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 640px) { .modes { grid-template-columns: 1fr; } }
+.mode {
+  text-align: left;
+  background: #0f1726;
+  border: 1px solid #263349;
+  border-radius: 10px;
+  padding: 12px 14px;
+  cursor: pointer;
+  color: #93a1b5;
+  font: inherit;
+}
+.mode strong { display: block; color: #e6edf7; font-size: 14px; margin-bottom: 3px; }
+.mode span { font-size: 12px; line-height: 1.4; display: block; }
+.mode:hover { border-color: #37455f; }
+.mode.active { border-color: #4f8cff; background: #12203a; }
+.mode.active.danger { border-color: #fb923c; background: #2a1a10; }
+
+.warnbox {
+  background: #2a1a10;
+  border: 1px solid #7c3d12;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #f8c89a;
+  margin-bottom: 14px;
+}
+.warnbox strong { color: #fdba74; }
+
+.linkish {
+  background: none;
+  border: none;
+  color: #4f8cff;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 4px 0;
+}
+.advanced {
+  border-left: 2px solid #263349;
+  padding-left: 14px;
+  margin: 8px 0 14px;
+}
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 640px) { .grid2 { grid-template-columns: 1fr; } }
+
+/* severity tiles ------------------------------------------------------ */
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  margin-bottom: 18px;
+}
+@media (max-width: 760px) { .tiles { grid-template-columns: repeat(3, 1fr); } }
+.tile {
+  background: #131c2e;
+  border: 1px solid #263349;
+  border-top: 3px solid #263349;
+  border-radius: 10px;
+  padding: 14px 10px;
+  text-align: center;
+}
+.tile-n { font-size: 26px; font-weight: 600; line-height: 1; }
+.tile-l { font-size: 11px; color: #93a1b5; margin-top: 6px; text-transform: uppercase; letter-spacing: .4px; }
+
+/* findings ------------------------------------------------------------ */
+.finding {
+  border: 1px solid #263349;
+  border-left: 3px solid #263349;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+.finding.critical { border-left-color: #f43f5e; }
+.finding.high     { border-left-color: #fb923c; }
+.finding.medium   { border-left-color: #fbbf24; }
+.finding.low      { border-left-color: #38bdf8; }
+.finding.info     { border-left-color: #93a1b5; }
+
+.finding-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #0f1726;
+  border: none;
+  padding: 11px 14px;
+  cursor: pointer;
+  color: #e6edf7;
+  font: inherit;
+  font-size: 13px;
+  text-align: left;
+}
+.finding-head:hover { background: #12203a; }
+.sev {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  padding: 3px 7px;
+  border-radius: 4px;
+  color: #0b1120;
+  flex-shrink: 0;
+}
+.finding-title { flex: 1; }
+.tag {
+  font-size: 10px;
+  padding: 2px 7px;
+  border-radius: 10px;
+  background: #1f2a3d;
+  color: #93a1b5;
+  flex-shrink: 0;
+}
+.tag.diff { background: #12305c; color: #8ab4ff; }
+.owasp { font-size: 11px; color: #6b7a91; flex-shrink: 0; }
+.chev { color: #6b7a91; width: 12px; text-align: center; flex-shrink: 0; }
+
+.finding-body {
+  padding: 14px;
+  background: #0b1120;
+  border-top: 1px solid #263349;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.finding-body p { margin: 0 0 10px; }
+
+.compare {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 12px 0;
+}
+.side {
+  flex: 1;
+  background: #131c2e;
+  border: 1px solid #263349;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.side.loaded { border-color: #7c3d12; background: #1c1409; }
+.side-label { font-size: 10px; text-transform: uppercase; letter-spacing: .5px; color: #93a1b5; }
+.side-val { font-size: 18px; font-weight: 600; margin-top: 3px; }
+.side-sub { font-size: 11px; color: #6b7a91; }
+.arrow { color: #6b7a91; font-size: 18px; }
+
+.recovery { font-size: 12px; padding: 8px 10px; border-radius: 6px; }
+.recovery.ok   { background: #0d2318; color: #6ee7b7; }
+.recovery.warn { background: #2a1a10; color: #fdba74; }
+
+.evidence {
+  background: #060a12;
+  border: 1px solid #1c2738;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: #b6c2d4;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 8px 0 0;
+}
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 14px; }
+.chip {
+  font-size: 11.5px;
+  padding: 3px 9px;
+  border-radius: 12px;
+  background: #16203355;
+  border: 1px solid #263349;
+  color: #b6c2d4;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.stressbar {
+  margin-top: 12px;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.stressbar strong { font-size: 13px; }
+.stressbar.ok   { background: #0d2318; border: 1px solid #1d5638; color: #a7e8c6; }
+.stressbar.ok strong { color: #6ee7b7; }
+.stressbar.weak { background: #2a1a10; border: 1px solid #7c3d12; color: #f8c89a; }
+.stressbar.weak strong { color: #fdba74; }
+
+.cmpnote {
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 9px 11px;
+  border-radius: 8px;
+  margin: 4px 0 10px;
+}
+.cmpnote.on  { background: #0d2318; border: 1px solid #1d5638; color: #a7e8c6; }
+.cmpnote.off { background: #131c2e; border: 1px solid #263349; color: #93a1b5; }

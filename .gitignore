@@ -2,6 +2,7 @@
 backend/venv/
 __pycache__/
 *.pyc
+.pytest_cache/
 
 # Load-test run artifacts (per-job Locust CSVs / logs)
 backend/runs/
@@ -16,5 +17,9 @@ frontend/dist/
 # External vulnerable-app clone (used as a local security-scan target, not our code)
 juice-shop/
 
-# Machine-local Claude settings
+# Machine-local editor and Claude settings
 .claude/settings.local.json
+.vscode/
+
+# Build archives - the source is already in the repository
+*.tar.gz

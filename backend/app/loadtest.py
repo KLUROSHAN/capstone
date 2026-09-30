@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
 import subprocess
 import sys
 import threading
@@ -23,7 +24,35 @@ from . import analysis
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
 LOCUSTFILE = os.path.join(APP_DIR, "locustfile.py")
 RUNS_DIR = os.path.join(APP_DIR, "..", "runs")
-LOCUST_BIN = os.path.join(sys.prefix, "bin", "locust")
+def _resolve_locust() -> list[str]:
+    """
+    Locate the Locust executable.
+
+    An earlier version hard-coded ``os.path.join(sys.prefix, "bin", "locust")``,
+    which only holds when Locust was installed into the same virtualenv that is
+    running this process. Outside a venv - or with a system or user-level
+    install - that path does not exist and every job fails with a bare
+    "No such file or directory", which reads like a bug in the target rather
+    than a misconfiguration here.
+
+    Resolution order:
+      1. the current environment's bin directory (correct inside a venv)
+      2. whatever is on PATH
+      3. ``python -m locust`` - always works when Locust is importable at all
+    """
+    candidate = os.path.join(sys.prefix, "bin", "locust")
+    if os.path.exists(candidate):
+        return [candidate]
+
+    found = shutil.which("locust")
+    if found:
+        return [found]
+
+    # Guaranteed to work if the package is installed for this interpreter.
+    return [sys.executable, "-m", "locust"]
+
+
+LOCUST_CMD = _resolve_locust()
 
 
 # Demo-safe default ramp. The plan targets 100 -> 100k users; reaching the top
@@ -121,7 +150,7 @@ class JobManager:
         env["TARGET_PATH"] = job.path
 
         cmd = [
-            LOCUST_BIN,
+            *LOCUST_CMD,
             "-f", LOCUSTFILE,
             "--headless",
             "--host", job.host,

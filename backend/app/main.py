@@ -14,8 +14,9 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field, field_validator
 
 from .loadtest import manager
+from .security.api import router as security_router
 
-app = FastAPI(title="Capstone - Load & Performance Engine", version="0.1.0")
+app = FastAPI(title="Capstone - Load, Performance & Security Platform", version="0.2.0")
 
 # Allow the Vite dev server (and any localhost port) to call the API.
 app.add_middleware(
@@ -24,6 +25,9 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+# Engine 2 - differential security scanning under load.
+app.include_router(security_router)
 
 
 class Stage(BaseModel):
