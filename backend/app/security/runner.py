@@ -144,7 +144,10 @@ class ProbeRunner:
                 timeout=self.timeout, follow_redirects=True, verify=self.verify_tls
             ) as client:
                 r = await client.get(url)
-                if r.status_code == 200:
+                # A redirect that leaves the host we were asked to read is not
+                # followed into: content from somewhere else says nothing about
+                # this target, and the scan was authorised for this target only.
+                if r.status_code == 200 and r.url.host == httpx.URL(url).host:
                     return r.text
         except Exception:  # noqa: BLE001
             pass

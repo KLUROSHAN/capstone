@@ -94,3 +94,28 @@ class TestJobLifecycle:
     def test_scans_are_listed(self, client):
         client.post("/api/scan", json={"url": "http://127.0.0.1:59999", "authorized": True})
         assert len(client.get("/api/scans").json()["scans"]) >= 1
+
+
+class TestReportEndpoint:
+    def test_report_for_unknown_scan_is_404(self, client):
+        assert client.get("/api/scan/doesnotexist/report.pdf").status_code == 404
+
+    def test_report_is_a_pdf_attachment(self, client):
+        scan_id = client.post(
+            "/api/scan",
+            json={"url": "http://127.0.0.1:59999", "authorized": True, "static_only": True},
+        ).json()["scan_id"]
+
+        for _ in range(100):
+            if client.get(f"/api/scan/{scan_id}").json()["status"] in ("completed", "failed"):
+                break
+            time.sleep(0.2)
+
+        r = client.get(f"/api/scan/{scan_id}/report.pdf")
+        assert r.status_code == 200
+        assert r.headers["content-type"] == "application/pdf"
+        # The browser must be told to save it rather than try to display it in
+        # place, and the filename must say which target it describes.
+        assert "attachment" in r.headers["content-disposition"]
+        assert ".pdf" in r.headers["content-disposition"]
+        assert r.content.startswith(b"%PDF-")

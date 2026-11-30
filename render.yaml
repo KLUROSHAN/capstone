@@ -1,0 +1,20 @@
+# Render Blueprint. In Render: New -> Blueprint -> pick this repository.
+# Render asks for ACCESS_KEY when it creates the service; it is never stored here.
+services:
+  - type: web
+    name: load-aware-scanner
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: ACCESS_KEY
+        sync: false          # you type a password of your choice in the dashboard
+      - key: ENGINE2_MAX_CONCURRENT_SCANS
+        value: "1"           # a free instance has little CPU; one scan at a time
+      # Uncomment to accept only the demo target bundled in the container.
+      # Recommended on a free plan: a service that sends heavy traffic to the
+      # public internet may be suspended by the host.
+      # - key: ALLOWED_TARGET_HOSTS
+      #   value: "127.0.0.1,localhost"

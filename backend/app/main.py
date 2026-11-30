@@ -6,6 +6,11 @@ Endpoints
   POST /api/loadtest                   start a job (enforces the consent gate)
   GET  /api/loadtest/{job_id}          status + live/final results
   POST /api/loadtest/{job_id}/stop     stop a running job
+  GET  /api/auth/status                does this deployment ask for an access key?
+  POST /api/auth/check                 is the supplied access key correct?
+
+Hosted deployments: see deploy.py for ACCESS_KEY, FRONTEND_DIST and
+ALLOWED_TARGET_HOSTS. With none of them set this behaves as it always did.
 """
 from __future__ import annotations
 
@@ -13,6 +18,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field, field_validator
 
+from . import deploy
 from .loadtest import manager
 from .security.api import router as security_router
 
@@ -22,9 +28,13 @@ app = FastAPI(title="Capstone - Load, Performance & Security Platform", version=
 app.add_middleware(
     CORSMiddleware,
     allow_origin_regex=r"http://(localhost|127\.0\.0\.1)(:\d+)?",
+    allow_origins=deploy.extra_origins(),
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+# Access-key gate for hosted deployments (a no-op unless ACCESS_KEY is set).
+deploy.install(app)
 
 # Engine 2 - differential security scanning under load.
 app.include_router(security_router)
@@ -66,6 +76,7 @@ def start_loadtest(req: StartRequest):
             status_code=403,
             detail="Authorization required: you must confirm you are allowed to test this site.",
         )
+    deploy.check_target_allowed(req.url)
     stages = [s.model_dump() for s in req.stages] if req.stages else None
     job = manager.create(req.url, stages)
     return {"job_id": job.id, "status": job.status}
@@ -88,3 +99,8 @@ def stop_loadtest(job_id: str):
     if not stopped:
         raise HTTPException(status_code=409, detail=f"job is not running (status={job.status})")
     return {"job_id": job_id, "status": "stopped"}
+
+
+# Serve the built frontend when there is one. This registers a catch-all route,
+# so it has to come after every API route above.
+deploy.mount_frontend(app)

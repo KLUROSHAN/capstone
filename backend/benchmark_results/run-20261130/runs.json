@@ -1,0 +1,5655 @@
+[
+ {
+  "config": "default",
+  "group": "default",
+  "repeat": 0,
+  "scan_settings": {
+   "load_concurrency": 24,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.5,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.17,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 24,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "default",
+  "group": "default",
+  "repeat": 1,
+  "scan_settings": {
+   "load_concurrency": 24,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.5,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.13,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 24,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "default",
+  "group": "default",
+  "repeat": 2,
+  "scan_settings": {
+   "load_concurrency": 24,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.92,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 24,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "default",
+  "group": "default",
+  "repeat": 3,
+  "scan_settings": {
+   "load_concurrency": 24,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.07,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 24,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "default",
+  "group": "default",
+  "repeat": 4,
+  "scan_settings": {
+   "load_concurrency": 24,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.5,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.71,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 24,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "default",
+  "group": "default",
+  "repeat": 5,
+  "scan_settings": {
+   "load_concurrency": 24,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.5,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.24,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 24,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "default",
+  "group": "default",
+  "repeat": 6,
+  "scan_settings": {
+   "load_concurrency": 24,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.5,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.83,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 24,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "default",
+  "group": "default",
+  "repeat": 7,
+  "scan_settings": {
+   "load_concurrency": 24,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.01,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 24,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "default",
+  "group": "default",
+  "repeat": 8,
+  "scan_settings": {
+   "load_concurrency": 24,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.23,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 24,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "default",
+  "group": "default",
+  "repeat": 9,
+  "scan_settings": {
+   "load_concurrency": 24,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.03,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 24,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "near-threshold c=6, 1 pass",
+  "group": "near-threshold",
+  "repeat": 0,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 19,
+  "differential_confirmed": [
+   "headers_dropped_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.37,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "headers_dropped_load"
+  ],
+  "load_missed": [
+   "authz_fail_open_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 1 pass",
+  "group": "near-threshold",
+  "repeat": 1,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 21,
+  "differential_confirmed": [
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.15,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "authz_fail_open_load",
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 1 pass",
+  "group": "near-threshold",
+  "repeat": 2,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 21,
+  "differential_confirmed": [
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.26,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "authz_fail_open_load",
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 1 pass",
+  "group": "near-threshold",
+  "repeat": 3,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 18,
+  "differential_confirmed": [
+   "headers_dropped_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.94,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "headers_dropped_load"
+  ],
+  "load_missed": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 1 pass",
+  "group": "near-threshold",
+  "repeat": 4,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.75,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 1 pass",
+  "group": "near-threshold",
+  "repeat": 5,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 19,
+  "differential_confirmed": [
+   "headers_dropped_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.58,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "headers_dropped_load"
+  ],
+  "load_missed": [
+   "authz_fail_open_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 1 pass",
+  "group": "near-threshold",
+  "repeat": 6,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 21,
+  "differential_confirmed": [
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.77,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "authz_fail_open_load",
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 1 pass",
+  "group": "near-threshold",
+  "repeat": 7,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.06,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 1 pass",
+  "group": "near-threshold",
+  "repeat": 8,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 20,
+  "differential_confirmed": [
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.25,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 1 pass",
+  "group": "near-threshold",
+  "repeat": 9,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 21,
+  "differential_confirmed": [
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.62,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "authz_fail_open_load",
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 3 passes",
+  "group": "near-threshold",
+  "repeat": 0,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.83,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [
+   "cmp_api_products__low",
+   "sensitive__env",
+   "sensitive_api_Users",
+   "sensitive_metrics"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 3 passes",
+  "group": "near-threshold",
+  "repeat": 1,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.5,
+  "non_info_findings": 20,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.59,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [
+   "api_admin_lowpriv",
+   "api_admin_noauth",
+   "api_orders_noauth",
+   "cmp_api_BasketItems__admin",
+   "cmp_api_BasketItems__low",
+   "cmp_api_Cards__admin",
+   "cmp_api_Cards__low",
+   "cmp_api_Complaints__low",
+   "cmp_api_Users__low",
+   "cmp_api__low",
+   "cmp_api_admin_reports__low",
+   "cmp_api_admin_users__admin",
+   "cmp_api_cart__low",
+   "cmp_api_debug_config__low",
+   "cmp_api_internal_metrics__admin",
+   "cmp_api_internal_metrics__low",
+   "cmp_api_orders__low",
+   "cmp_api_products__admin",
+   "cmp_api_products__low",
+   "cmp_rest_admin_application_configuration__admin",
+   "cmp_rest_admin_application_configuration__low",
+   "cmp_rest_admin_application_version__admin",
+   "cmp_rest_basket_1__admin",
+   "cmp_rest_basket_1__low",
+   "cmp_rest_basket_2__admin",
+   "discovered_api_internal_metrics",
+   "login_burst",
+   "sensitive__DS_Store",
+   "sensitive_backup",
+   "sensitive_metrics"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 3 passes",
+  "group": "near-threshold",
+  "repeat": 2,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.95,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [
+   "cmp_api_Addresss__low",
+   "cmp_api_BasketItems__admin",
+   "cmp_api_Cards__admin",
+   "cmp_api_Cards__low",
+   "cmp_api_Users_1__admin",
+   "cmp_api_Users_1__low",
+   "cmp_rest_basket_2__admin",
+   "cmp_rest_basket_2__low",
+   "discovered_api",
+   "mass_assignment",
+   "sensitive__DS_Store",
+   "sensitive__env",
+   "sensitive_backup",
+   "sensitive_ftp"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 3 passes",
+  "group": "near-threshold",
+  "repeat": 3,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.07,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [
+   "api_admin_noauth",
+   "cmp_api__admin",
+   "cmp_api_admin_reports__admin",
+   "cmp_api_admin_reports__low",
+   "cmp_api_admin_users__low",
+   "cmp_api_products__low",
+   "cmp_rest_admin_application_version__low",
+   "debug_config",
+   "discovered_api_cart",
+   "mass_assignment",
+   "sensitive__DS_Store",
+   "sensitive__env",
+   "sensitive__git_config",
+   "sensitive_api_Users",
+   "sensitive_api_docs",
+   "sensitive_backup",
+   "sensitive_rest_admin_application_configuration",
+   "sensitive_server_status",
+   "sensitive_swagger_json"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 3 passes",
+  "group": "near-threshold",
+  "repeat": 4,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.15,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [
+   "api_admin_lowpriv",
+   "api_orders_noauth",
+   "cmp_api_Cards__admin",
+   "cmp_api_Users__admin",
+   "cmp_api_admin_reports__low",
+   "cmp_api_cart__low",
+   "cmp_api_debug_config__admin",
+   "cmp_api_internal_metrics__admin",
+   "cmp_api_internal_metrics__low",
+   "cmp_api_orders__admin",
+   "cmp_api_products__low",
+   "cmp_api_profile__low",
+   "cmp_rest_admin_application_configuration__admin",
+   "cmp_rest_admin_application_version__admin",
+   "cmp_rest_admin_application_version__low",
+   "cmp_rest_basket_2__low",
+   "debug_config",
+   "discovered_api_admin_reports",
+   "discovered_api_cart",
+   "mass_assignment",
+   "sensitive__DS_Store",
+   "sensitive__env",
+   "sensitive_backup",
+   "sensitive_metrics",
+   "sensitive_phpinfo_php"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 3 passes",
+  "group": "near-threshold",
+  "repeat": 5,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.98,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [
+   "api_admin_lowpriv",
+   "cmp_api_Complaints__low",
+   "cmp_api_Users__low",
+   "cmp_api_admin_reports__low",
+   "cmp_api_admin_users__low",
+   "cmp_rest_admin_application_configuration__admin",
+   "cmp_rest_admin_application_version__admin",
+   "cmp_rest_admin_application_version__low",
+   "control_absent",
+   "discovered_api_admin_reports",
+   "discovered_api_cart",
+   "malformed_input",
+   "mass_assignment",
+   "sensitive__DS_Store",
+   "sensitive__env",
+   "sensitive__git_config",
+   "sensitive_api_docs",
+   "sensitive_backup",
+   "sensitive_server_status",
+   "sensitive_swagger_json"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 3 passes",
+  "group": "near-threshold",
+  "repeat": 6,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 19,
+  "differential_confirmed": [
+   "headers_dropped_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.27,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [
+   "cmp_api_Users__admin",
+   "cmp_api_Users__low",
+   "cmp_api_debug_config__low",
+   "cmp_api_internal_metrics__admin",
+   "cmp_api_internal_metrics__low",
+   "cmp_api_orders__low",
+   "cmp_api_products__admin",
+   "cmp_api_profile__admin",
+   "cmp_rest_admin_application_configuration__admin",
+   "control_absent",
+   "discovered_api_products",
+   "sensitive_ftp",
+   "sensitive_phpinfo_php"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "headers_dropped_load"
+  ],
+  "load_missed": [
+   "authz_fail_open_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 3 passes",
+  "group": "near-threshold",
+  "repeat": 7,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.0,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [
+   "api_admin_noauth",
+   "cmp_api_admin_reports__admin",
+   "cmp_api_admin_users__admin",
+   "cmp_api_admin_users__low",
+   "cmp_api_cart__admin",
+   "cmp_api_debug_config__admin",
+   "cmp_api_internal_metrics__admin",
+   "cmp_api_internal_metrics__low",
+   "cmp_api_orders__admin",
+   "cmp_rest_admin_application_version__admin",
+   "cmp_rest_admin_application_version__low",
+   "discovered_api_cart",
+   "sensitive__DS_Store",
+   "sensitive__env",
+   "sensitive__git_config",
+   "sensitive_actuator_env",
+   "sensitive_api_docs",
+   "sensitive_rest_admin_application_configuration",
+   "sensitive_server_status",
+   "sensitive_swagger_json"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 3 passes",
+  "group": "near-threshold",
+  "repeat": 8,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.5,
+  "non_info_findings": 21,
+  "differential_confirmed": [
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.53,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [
+   "cmp_api_admin_reports__admin",
+   "cmp_api_products__low",
+   "cmp_rest_user_whoami__low",
+   "discovered_api_admin_reports",
+   "discovered_api_cart",
+   "login_burst",
+   "sensitive_rest_admin_application_configuration"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "authz_fail_open_load",
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=6, 3 passes",
+  "group": "near-threshold",
+  "repeat": 9,
+  "scan_settings": {
+   "load_concurrency": 6,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.1,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 6,
+  "found_only_in_later_pass": [
+   "cmp_api_Addresss__admin",
+   "cmp_api_Addresss__low",
+   "cmp_api_Users__admin",
+   "cmp_api_Users__low",
+   "cmp_api_admin_reports__low",
+   "cmp_api_internal_metrics__low",
+   "cmp_api_me__low",
+   "cmp_api_orders__admin",
+   "cmp_api_orders__low",
+   "cmp_api_products__admin",
+   "cmp_api_profile__admin",
+   "cmp_api_profile__low",
+   "cmp_rest_basket_1__admin",
+   "cmp_rest_basket_1__low",
+   "cmp_rest_basket_2__admin",
+   "cmp_rest_user_whoami__admin",
+   "discovered_api_cart",
+   "sensitive__DS_Store",
+   "sensitive__git_config"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=8, 1 pass",
+  "group": "near-threshold",
+  "repeat": 0,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.2,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.94,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=8, 1 pass",
+  "group": "near-threshold",
+  "repeat": 1,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.32,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 9,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=8, 1 pass",
+  "group": "near-threshold",
+  "repeat": 2,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.1,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=8, 1 pass",
+  "group": "near-threshold",
+  "repeat": 3,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.54,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=8, 1 pass",
+  "group": "near-threshold",
+  "repeat": 4,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.2,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.9,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=8, 1 pass",
+  "group": "near-threshold",
+  "repeat": 5,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.31,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=8, 1 pass",
+  "group": "near-threshold",
+  "repeat": 6,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.0,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 9,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=8, 1 pass",
+  "group": "near-threshold",
+  "repeat": 7,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.99,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=8, 1 pass",
+  "group": "near-threshold",
+  "repeat": 8,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.94,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=8, 1 pass",
+  "group": "near-threshold",
+  "repeat": 9,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 1
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 22,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.26,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": [
+   "rate_limit_bypass_load"
+  ]
+ },
+ {
+  "config": "near-threshold c=8, 3 passes",
+  "group": "near-threshold",
+  "repeat": 0,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.84,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [
+   "sensitive__DS_Store",
+   "sensitive_actuator_env",
+   "sensitive_api_docs",
+   "sensitive_backup",
+   "sensitive_swagger_json"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "near-threshold c=8, 3 passes",
+  "group": "near-threshold",
+  "repeat": 1,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.9,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [
+   "sensitive_api_Users",
+   "sensitive_metrics",
+   "sensitive_phpinfo_php",
+   "sensitive_rest_admin_application_configuration"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "near-threshold c=8, 3 passes",
+  "group": "near-threshold",
+  "repeat": 2,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.98,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [
+   "api_admin_lowpriv",
+   "api_admin_noauth",
+   "api_orders_noauth",
+   "control_absent_root",
+   "debug_config",
+   "mass_assignment",
+   "sensitive__env"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "near-threshold c=8, 3 passes",
+  "group": "near-threshold",
+  "repeat": 3,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.08,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [
+   "sensitive__DS_Store",
+   "sensitive_actuator_env",
+   "sensitive_api_docs",
+   "sensitive_backup",
+   "sensitive_server_status",
+   "sensitive_swagger_json"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "near-threshold c=8, 3 passes",
+  "group": "near-threshold",
+  "repeat": 4,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.88,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [
+   "sensitive__DS_Store",
+   "sensitive__git_config",
+   "sensitive_backup",
+   "sensitive_ftp"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "near-threshold c=8, 3 passes",
+  "group": "near-threshold",
+  "repeat": 5,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.11,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [
+   "api_admin_lowpriv",
+   "mass_assignment",
+   "sensitive__DS_Store",
+   "sensitive__env",
+   "sensitive_api_docs",
+   "sensitive_backup",
+   "sensitive_swagger_json"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "near-threshold c=8, 3 passes",
+  "group": "near-threshold",
+  "repeat": 6,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.5,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.32,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [
+   "sensitive__DS_Store",
+   "sensitive_actuator_env",
+   "sensitive_api_docs",
+   "sensitive_backup",
+   "sensitive_metrics",
+   "sensitive_server_status",
+   "sensitive_swagger_json"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "near-threshold c=8, 3 passes",
+  "group": "near-threshold",
+  "repeat": 7,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.5,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.15,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [
+   "sensitive_actuator_env",
+   "sensitive_api_docs",
+   "sensitive_backup",
+   "sensitive_ftp",
+   "sensitive_metrics",
+   "sensitive_server_status",
+   "sensitive_swagger_json"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "near-threshold c=8, 3 passes",
+  "group": "near-threshold",
+  "repeat": 8,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.5,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.14,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [
+   "api_admin_lowpriv",
+   "sensitive__env",
+   "sensitive__git_config",
+   "sensitive_backup",
+   "sensitive_ftp"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "near-threshold c=8, 3 passes",
+  "group": "near-threshold",
+  "repeat": 9,
+  "scan_settings": {
+   "load_concurrency": 8,
+   "load_path": "/__slow?ms=250",
+   "loaded_passes": 3
+  },
+  "target_env": {
+   "VULN_LOAD_THRESHOLD": "8"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.5,
+  "non_info_findings": 23,
+  "differential_confirmed": [
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "degraded_under_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.86,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 8,
+  "found_only_in_later_pass": [
+   "cmp_rest_user_whoami__admin",
+   "cmp_rest_user_whoami__low",
+   "discovered_api",
+   "discovered_api_admin_reports",
+   "discovered_api_cart",
+   "discovered_api_internal_metrics",
+   "discovered_api_products",
+   "login_burst",
+   "sensitive_phpinfo_php",
+   "sensitive_rest_admin_application_configuration"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ],
+  "load_missed": []
+ },
+ {
+  "config": "fast-path (load on /)",
+  "group": "fast-path",
+  "repeat": 0,
+  "scan_settings": {
+   "load_concurrency": 12,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 4.0,
+  "non_info_findings": 17,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_ineffective"
+  ],
+  "stress_ratio": 2.8,
+  "old_rule_says_effective": true,
+  "verdict": "not_demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 0,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [],
+  "load_missed": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "fast-path (load on /)",
+  "group": "fast-path",
+  "repeat": 1,
+  "scan_settings": {
+   "load_concurrency": 12,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 4.0,
+  "non_info_findings": 17,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_ineffective"
+  ],
+  "stress_ratio": 2.69,
+  "old_rule_says_effective": true,
+  "verdict": "not_demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 0,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [],
+  "load_missed": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "fast-path (load on /)",
+  "group": "fast-path",
+  "repeat": 2,
+  "scan_settings": {
+   "load_concurrency": 12,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 4.1,
+  "non_info_findings": 18,
+  "differential_confirmed": [
+   "headers_dropped_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [
+   "load_phase_ineffective"
+  ],
+  "stress_ratio": 2.5,
+  "old_rule_says_effective": true,
+  "verdict": "not_demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 0,
+  "found_only_in_later_pass": [
+   "cmp_api_BasketItems__admin"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "headers_dropped_load"
+  ],
+  "load_missed": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "fast-path (load on /)",
+  "group": "fast-path",
+  "repeat": 3,
+  "scan_settings": {
+   "load_concurrency": 12,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 4.1,
+  "non_info_findings": 17,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_ineffective"
+  ],
+  "stress_ratio": 4.29,
+  "old_rule_says_effective": true,
+  "verdict": "not_demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 0,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [],
+  "load_missed": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "fast-path (load on /)",
+  "group": "fast-path",
+  "repeat": 4,
+  "scan_settings": {
+   "load_concurrency": 12,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.9,
+  "non_info_findings": 17,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_ineffective"
+  ],
+  "stress_ratio": 2.12,
+  "old_rule_says_effective": true,
+  "verdict": "not_demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 0,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [],
+  "load_missed": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "fast-path (load on /)",
+  "group": "fast-path",
+  "repeat": 5,
+  "scan_settings": {
+   "load_concurrency": 12,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 4.0,
+  "non_info_findings": 17,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_ineffective"
+  ],
+  "stress_ratio": 3.64,
+  "old_rule_says_effective": true,
+  "verdict": "not_demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 0,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [],
+  "load_missed": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "fast-path (load on /)",
+  "group": "fast-path",
+  "repeat": 6,
+  "scan_settings": {
+   "load_concurrency": 12,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.9,
+  "non_info_findings": 17,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_ineffective"
+  ],
+  "stress_ratio": 3.55,
+  "old_rule_says_effective": true,
+  "verdict": "not_demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 0,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [],
+  "load_missed": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "fast-path (load on /)",
+  "group": "fast-path",
+  "repeat": 7,
+  "scan_settings": {
+   "load_concurrency": 12,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 4.0,
+  "non_info_findings": 17,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_ineffective"
+  ],
+  "stress_ratio": 2.73,
+  "old_rule_says_effective": true,
+  "verdict": "not_demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 0,
+  "found_only_in_later_pass": [],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [],
+  "load_missed": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "headers_dropped_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "fast-path (load on /)",
+  "group": "fast-path",
+  "repeat": 8,
+  "scan_settings": {
+   "load_concurrency": 12,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 4.1,
+  "non_info_findings": 18,
+  "differential_confirmed": [
+   "headers_dropped_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [
+   "load_phase_ineffective"
+  ],
+  "stress_ratio": 2.62,
+  "old_rule_says_effective": true,
+  "verdict": "not_demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 0,
+  "found_only_in_later_pass": [
+   "cmp_api_internal_metrics__low",
+   "cmp_api_orders__admin"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "headers_dropped_load"
+  ],
+  "load_missed": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "fast-path (load on /)",
+  "group": "fast-path",
+  "repeat": 9,
+  "scan_settings": {
+   "load_concurrency": 12,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 4.0,
+  "non_info_findings": 18,
+  "differential_confirmed": [
+   "headers_dropped_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [
+   "load_phase_ineffective"
+  ],
+  "stress_ratio": 2.78,
+  "old_rule_says_effective": true,
+  "verdict": "not_demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 0,
+  "found_only_in_later_pass": [
+   "cmp_api_admin_reports__low"
+  ],
+  "static_planted": 13,
+  "static_detected": [
+   "client_side_only_authz",
+   "dangerous_methods",
+   "directory_listing",
+   "endpoints_in_bundle",
+   "insecure_cookie",
+   "missing_csp",
+   "missing_hsts",
+   "permissive_cors",
+   "secrets_in_bundle",
+   "source_map_exposed",
+   "unauth_api_access",
+   "verbose_errors",
+   "version_disclosure"
+  ],
+  "static_missed": [],
+  "load_planted": 5,
+  "load_detected": [
+   "headers_dropped_load"
+  ],
+  "load_missed": [
+   "audit_log_drop_load",
+   "authz_fail_open_load",
+   "rate_limit_bypass_load",
+   "stack_trace_leak_load"
+  ]
+ },
+ {
+  "config": "control: latched",
+  "group": "controls",
+  "repeat": 0,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "latched"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 2,
+  "differential_confirmed": [],
+  "differential_for_review": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "differential_any": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.88,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: latched",
+  "group": "controls",
+  "repeat": 1,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "latched"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 2,
+  "differential_confirmed": [],
+  "differential_for_review": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "differential_any": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.85,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: latched",
+  "group": "controls",
+  "repeat": 2,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "latched"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.5,
+  "non_info_findings": 2,
+  "differential_confirmed": [],
+  "differential_for_review": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "differential_any": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.25,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: latched",
+  "group": "controls",
+  "repeat": 3,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "latched"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 2,
+  "differential_confirmed": [],
+  "differential_for_review": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "differential_any": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.81,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: latched",
+  "group": "controls",
+  "repeat": 4,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "latched"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 2,
+  "differential_confirmed": [],
+  "differential_for_review": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "differential_any": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.07,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: latched",
+  "group": "controls",
+  "repeat": 5,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "latched"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 2,
+  "differential_confirmed": [],
+  "differential_for_review": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "differential_any": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.86,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: latched",
+  "group": "controls",
+  "repeat": 6,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "latched"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 2,
+  "differential_confirmed": [],
+  "differential_for_review": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "differential_any": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.0,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: latched",
+  "group": "controls",
+  "repeat": 7,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "latched"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 2,
+  "differential_confirmed": [],
+  "differential_for_review": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "differential_any": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.49,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: latched",
+  "group": "controls",
+  "repeat": 8,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "latched"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 2,
+  "differential_confirmed": [],
+  "differential_for_review": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "differential_any": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.8,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: latched",
+  "group": "controls",
+  "repeat": 9,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "latched"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 2,
+  "differential_confirmed": [],
+  "differential_for_review": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "differential_any": [
+   "authz_fail_open_load",
+   "headers_dropped_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.07,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: variation",
+  "group": "controls",
+  "repeat": 0,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "variation"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.3,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: variation",
+  "group": "controls",
+  "repeat": 1,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "variation"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.12,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: variation",
+  "group": "controls",
+  "repeat": 2,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "variation"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.89,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: variation",
+  "group": "controls",
+  "repeat": 3,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "variation"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.54,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: variation",
+  "group": "controls",
+  "repeat": 4,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "variation"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.87,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: variation",
+  "group": "controls",
+  "repeat": 5,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "variation"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.95,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: variation",
+  "group": "controls",
+  "repeat": 6,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "variation"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.03,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: variation",
+  "group": "controls",
+  "repeat": 7,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "variation"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.04,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: variation",
+  "group": "controls",
+  "repeat": 8,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "variation"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.28,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: variation",
+  "group": "controls",
+  "repeat": 9,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "variation"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.22,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: slow",
+  "group": "controls",
+  "repeat": 0,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "slow"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 8.4,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 5.72,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 19.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: slow",
+  "group": "controls",
+  "repeat": 1,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "slow"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 8.5,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 5.79,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 19.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: slow",
+  "group": "controls",
+  "repeat": 2,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "slow"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 8.4,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 5.87,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 19.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: slow",
+  "group": "controls",
+  "repeat": 3,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "slow"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 8.5,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 5.75,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 19.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: slow",
+  "group": "controls",
+  "repeat": 4,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "slow"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 8.5,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 5.68,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 19.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: slow",
+  "group": "controls",
+  "repeat": 5,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "slow"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 8.4,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 5.84,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 19.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: slow",
+  "group": "controls",
+  "repeat": 6,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "slow"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 8.4,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 5.79,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 19.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: slow",
+  "group": "controls",
+  "repeat": 7,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "slow"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 8.4,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 5.85,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 19.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: slow",
+  "group": "controls",
+  "repeat": 8,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "slow"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 8.5,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 5.82,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 19.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: slow",
+  "group": "controls",
+  "repeat": 9,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "slow"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 8.4,
+  "non_info_findings": 0,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [],
+  "stress_ratio": 5.89,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 19.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: flat",
+  "group": "controls",
+  "repeat": 0,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "flat"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 1,
+  "differential_confirmed": [
+   "authz_fail_open_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "authz_fail_open_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.09,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: flat",
+  "group": "controls",
+  "repeat": 1,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "flat"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 1,
+  "differential_confirmed": [
+   "authz_fail_open_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "authz_fail_open_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.54,
+  "old_rule_says_effective": true,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: flat",
+  "group": "controls",
+  "repeat": 2,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "flat"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 1,
+  "differential_confirmed": [
+   "authz_fail_open_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "authz_fail_open_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.13,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: flat",
+  "group": "controls",
+  "repeat": 3,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "flat"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 1,
+  "differential_confirmed": [
+   "authz_fail_open_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "authz_fail_open_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.3,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: flat",
+  "group": "controls",
+  "repeat": 4,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "flat"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 1,
+  "differential_confirmed": [
+   "authz_fail_open_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "authz_fail_open_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.79,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: flat",
+  "group": "controls",
+  "repeat": 5,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "flat"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 1,
+  "differential_confirmed": [
+   "authz_fail_open_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "authz_fail_open_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.18,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: flat",
+  "group": "controls",
+  "repeat": 6,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "flat"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 1,
+  "differential_confirmed": [
+   "authz_fail_open_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "authz_fail_open_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.17,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: flat",
+  "group": "controls",
+  "repeat": 7,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "flat"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.4,
+  "non_info_findings": 1,
+  "differential_confirmed": [
+   "authz_fail_open_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "authz_fail_open_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 0.89,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: flat",
+  "group": "controls",
+  "repeat": 8,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "flat"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 1,
+  "differential_confirmed": [
+   "authz_fail_open_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "authz_fail_open_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.12,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "control: flat",
+  "group": "controls",
+  "repeat": 9,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/__slow?ms=250"
+  },
+  "target_env": {
+   "NEG_MODE": "flat"
+  },
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.3,
+  "non_info_findings": 1,
+  "differential_confirmed": [
+   "authz_fail_open_load"
+  ],
+  "differential_for_review": [],
+  "differential_any": [
+   "authz_fail_open_load"
+  ],
+  "inconclusive_notice": [],
+  "stress_ratio": 1.11,
+  "old_rule_says_effective": false,
+  "verdict": "demonstrated",
+  "basis": "direct_counter",
+  "inflight_median": 16.0,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: spa_catchall",
+  "group": "controls",
+  "repeat": 0,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.9,
+  "non_info_findings": 15,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 3.91,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: spa_catchall",
+  "group": "controls",
+  "repeat": 1,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 4.0,
+  "non_info_findings": 15,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 4.35,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: spa_catchall",
+  "group": "controls",
+  "repeat": 2,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.9,
+  "non_info_findings": 15,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 2.53,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: spa_catchall",
+  "group": "controls",
+  "repeat": 3,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.8,
+  "non_info_findings": 15,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 2.44,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: spa_catchall",
+  "group": "controls",
+  "repeat": 4,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 4.0,
+  "non_info_findings": 15,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 2.12,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: spa_catchall",
+  "group": "controls",
+  "repeat": 5,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.8,
+  "non_info_findings": 15,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 2.16,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: spa_catchall",
+  "group": "controls",
+  "repeat": 6,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.9,
+  "non_info_findings": 15,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 2.58,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: spa_catchall",
+  "group": "controls",
+  "repeat": 7,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.8,
+  "non_info_findings": 15,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 4.08,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: spa_catchall",
+  "group": "controls",
+  "repeat": 8,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.8,
+  "non_info_findings": 15,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 2.31,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: spa_catchall",
+  "group": "controls",
+  "repeat": 9,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.8,
+  "non_info_findings": 15,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 3.4,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: split_routing",
+  "group": "controls",
+  "repeat": 0,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.8,
+  "non_info_findings": 5,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 2.13,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: split_routing",
+  "group": "controls",
+  "repeat": 1,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.8,
+  "non_info_findings": 5,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 3.76,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: split_routing",
+  "group": "controls",
+  "repeat": 2,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.7,
+  "non_info_findings": 5,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 3.24,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: split_routing",
+  "group": "controls",
+  "repeat": 3,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.7,
+  "non_info_findings": 5,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 3.05,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: split_routing",
+  "group": "controls",
+  "repeat": 4,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.7,
+  "non_info_findings": 5,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 3.34,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: split_routing",
+  "group": "controls",
+  "repeat": 5,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.8,
+  "non_info_findings": 5,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 3.57,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: split_routing",
+  "group": "controls",
+  "repeat": 6,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.9,
+  "non_info_findings": 5,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 3.71,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: split_routing",
+  "group": "controls",
+  "repeat": 7,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.9,
+  "non_info_findings": 5,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 4.76,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: split_routing",
+  "group": "controls",
+  "repeat": 8,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.8,
+  "non_info_findings": 5,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 2.28,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ },
+ {
+  "config": "correct app: split_routing",
+  "group": "controls",
+  "repeat": 9,
+  "scan_settings": {
+   "load_concurrency": 16,
+   "load_path": "/"
+  },
+  "target_env": {},
+  "status": "completed",
+  "error": null,
+  "duration_s": 3.8,
+  "non_info_findings": 5,
+  "differential_confirmed": [],
+  "differential_for_review": [],
+  "differential_any": [],
+  "inconclusive_notice": [
+   "load_phase_unverified"
+  ],
+  "stress_ratio": 3.6,
+  "old_rule_says_effective": true,
+  "verdict": "unknown",
+  "basis": "no_counter",
+  "inflight_median": null,
+  "found_only_in_later_pass": []
+ }
+]

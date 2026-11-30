@@ -1,0 +1,15 @@
+# Keep the build context to what the image needs. Everything else in this
+# folder (reports, slides, the paper, backups, Juice Shop) stays out of it.
+*
+!Dockerfile
+!deploy/
+!backend/requirements.txt
+!backend/app/
+!backend/targets/
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/index.html
+!frontend/vite.config.js
+!frontend/src/
+**/__pycache__/
+**/*.pyc

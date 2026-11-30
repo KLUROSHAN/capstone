@@ -14,17 +14,18 @@ import {
 } from "recharts";
 
 const POLL_MS = 1500;
-const AXIS = "#93a1b5";
-const GRID = "#263349";
+const AXIS = "#7b8491";
+const GRID = "#e6e8ec";
 
-// Severity palette. Ordered hue ramp so seriousness reads without the label.
+// Severity palette - muted, printable, consistent with the PDF report.
 const SEV = {
-  critical: "#f43f5e",
-  high: "#fb923c",
-  medium: "#fbbf24",
-  low: "#38bdf8",
-  info: "#93a1b5",
+  critical: "#b3261e",
+  high: "#c2620d",
+  medium: "#946b00",
+  low: "#2b6cb0",
+  info: "#6b7280",
 };
+const SERIES = { latency: "#2456c9", error: "#b3261e", rps: "#1a7f4b", users: "#7b8491" };
 const SEV_ORDER = ["critical", "high", "medium", "low", "info"];
 
 // Parse a response as JSON, but turn the browser's cryptic "string did not match
@@ -44,13 +45,15 @@ async function readJson(res) {
 }
 
 const chartTheme = {
-  axis: { stroke: AXIS, fontSize: 12 },
+  axis: { stroke: AXIS, fontSize: 11.5, tickLine: false, axisLine: { stroke: GRID } },
   tooltip: {
     contentStyle: {
-      background: "#131c2e",
-      border: "1px solid #263349",
-      borderRadius: 8,
-      color: "#e6edf7",
+      background: "#ffffff",
+      border: "1px solid #cfd4db",
+      borderRadius: 6,
+      color: "#171a1f",
+      fontSize: 12.5,
+      boxShadow: "0 2px 8px rgba(0,0,0,0.06)",
     },
   },
 };
@@ -194,10 +197,7 @@ function LoadTestPanel() {
             </button>
           )}
         </div>
-        <div className="hint">
-          Default ramp: 10 → 25 → 50 → 100 → 200 concurrent users (demo-safe).
-          Higher targets need distributed Locust workers.
-        </div>
+        <div className="hint">Ramp: 10 → 25 → 50 → 100 → 200 concurrent users.</div>
         {error && <div className="error">{error}</div>}
       </div>
 
@@ -230,7 +230,7 @@ function LoadTestPanel() {
               </p>
               <ResponsiveContainer width="100%" height={260}>
                 <ComposedChart data={stages}>
-                  <CartesianGrid stroke={GRID} strokeDasharray="3 3" />
+                  <CartesianGrid stroke={GRID} vertical={false} />
                   <XAxis
                     dataKey="users"
                     {...chartTheme.axis}
@@ -250,16 +250,16 @@ function LoadTestPanel() {
                     yAxisId="r"
                     dataKey={(d) => Math.round(d.max_error_rate * 100)}
                     name="error rate %"
-                    fill="#f87171"
+                    fill={SERIES.error}
                     barSize={22}
-                    opacity={0.5}
+                    opacity={0.35}
                   />
                   <Line
                     yAxisId="l"
                     type="monotone"
                     dataKey="p95_ms"
                     name="p95 latency (ms)"
-                    stroke="#4f8cff"
+                    stroke={SERIES.latency}
                     strokeWidth={2}
                     dot={{ r: 3 }}
                   />
@@ -272,11 +272,11 @@ function LoadTestPanel() {
               <p className="chart-sub">average requests/sec sustained at each level</p>
               <ResponsiveContainer width="100%" height={260}>
                 <BarChart data={stages}>
-                  <CartesianGrid stroke={GRID} strokeDasharray="3 3" />
+                  <CartesianGrid stroke={GRID} vertical={false} />
                   <XAxis dataKey="users" {...chartTheme.axis} />
                   <YAxis {...chartTheme.axis} />
                   <Tooltip {...chartTheme.tooltip} />
-                  <Bar dataKey="avg_rps" name="req/sec" fill="#34d399" barSize={28} />
+                  <Bar dataKey="avg_rps" name="req/sec" fill={SERIES.rps} barSize={28} />
                 </BarChart>
               </ResponsiveContainer>
             </div>
@@ -287,7 +287,7 @@ function LoadTestPanel() {
             <p className="chart-sub">requests/sec and active users over the run</p>
             <ResponsiveContainer width="100%" height={220}>
               <ComposedChart data={liveSeries}>
-                <CartesianGrid stroke={GRID} strokeDasharray="3 3" />
+                <CartesianGrid stroke={GRID} vertical={false} />
                 <XAxis dataKey="t" {...chartTheme.axis} tickFormatter={(v) => `${v}s`} />
                 <YAxis yAxisId="l" {...chartTheme.axis} />
                 <YAxis yAxisId="r" orientation="right" {...chartTheme.axis} />
@@ -298,7 +298,7 @@ function LoadTestPanel() {
                   type="stepAfter"
                   dataKey="users"
                   name="users"
-                  stroke="#93a1b5"
+                  stroke={SERIES.users}
                   strokeWidth={1.5}
                   dot={false}
                 />
@@ -307,7 +307,7 @@ function LoadTestPanel() {
                   type="monotone"
                   dataKey="rps"
                   name="req/sec"
-                  stroke="#34d399"
+                  stroke={SERIES.rps}
                   strokeWidth={2}
                   dot={false}
                 />
@@ -367,9 +367,7 @@ function Finding({ f }) {
   return (
     <div className={`finding ${f.severity}`}>
       <button className="finding-head" onClick={() => setOpen(!open)}>
-        <span className="sev" style={{ background: SEV[f.severity] }}>
-          {f.severity}
-        </span>
+        <span className={`sev ${f.severity}`}>{f.severity}</span>
         <span className="finding-title">{f.title}</span>
         {differential && <span className="tag diff">under load</span>}
         {f.occurrences > 1 && <span className="tag">{f.occurrences} endpoints</span>}
@@ -380,6 +378,32 @@ function Finding({ f }) {
       {open && (
         <div className="finding-body">
           <p>{f.description}</p>
+
+          {/* Plain-English explanation. A finding nobody understands does not
+              get fixed, so what/why/fix sits above the technical evidence
+              rather than below it. */}
+          {(f.what || f.why || f.fix) && (
+            <div className="explain">
+              {f.what && (
+                <div className="ex">
+                  <span className="ex-l">What this means</span>
+                  <p>{f.what}</p>
+                </div>
+              )}
+              {f.why && (
+                <div className="ex">
+                  <span className="ex-l">Why it matters</span>
+                  <p>{f.why}</p>
+                </div>
+              )}
+              {f.fix && (
+                <div className="ex">
+                  <span className="ex-l">How to fix it</span>
+                  <p>{f.fix}</p>
+                </div>
+              )}
+            </div>
+          )}
 
           {differential && f.calm && f.loaded && "status" in f.calm && (
             <div className="compare">
@@ -418,6 +442,56 @@ function Finding({ f }) {
   );
 }
 
+// Whether the load reached the target is judged from direct evidence: the
+// target's own in-flight counter when it exposes one, or a property that
+// changed under load and recovered. Response time is shown as a hint only -
+// it was found to mislead in both directions.
+const LOAD_VERDICT = {
+  demonstrated: { cls: "ok", title: "Load reached the target" },
+  not_demonstrated: { cls: "weak", title: "Load did not reach the intended level" },
+  unknown: { cls: "weak", title: "Load reach could not be verified" },
+};
+
+function LoadEvidence({ evidence }) {
+  const v = LOAD_VERDICT[evidence.verdict] || LOAD_VERDICT.unknown;
+  const d = evidence.direct;
+  const c = evidence.client;
+  const lat = evidence.latency || {};
+  const late = Object.keys(evidence.found_only_in_later_pass || {}).length;
+  const reason = evidence.reason || "";
+  return (
+    <div className={`stressbar ${v.cls}`}>
+      <strong>{v.title}</strong>
+      <span>{reason.charAt(0).toUpperCase() + reason.slice(1)}.</span>
+      {d && (
+        <span>
+          In flight on the target while probing: median {d.median}, min {d.min}, max {d.max}
+          {d.server_peak != null ? `, peak ${d.server_peak}` : ""} (intended {evidence.target_inflight}).
+        </span>
+      )}
+      {c && (
+        <span>
+          Load sent: {c.requests_sent} requests on {c.path} over {c.seconds}s, {c.errors} errors, up to{" "}
+          {c.peak_inflight} at once. Suite sent {evidence.loaded_passes}× under load
+          {late > 0 ? `; ${late} probe${late === 1 ? "" : "s"} showed a change only in a later pass` : ""}.
+        </span>
+      )}
+      {lat.ratio != null && (
+        <span>
+          Response time (hint only, does not decide this): {lat.calm_median_ms} ms idle →{" "}
+          {lat.loaded_median_ms} ms under load ({lat.ratio}×).
+        </span>
+      )}
+      {evidence.verdict !== "demonstrated" && (
+        <span>
+          Under-load checks are inconclusive, not negative. Point the load at an endpoint that
+          takes the server time, or raise concurrency.
+        </span>
+      )}
+    </div>
+  );
+}
+
 function SecurityPanel() {
   const [url, setUrl] = useState("");
   const [authorized, setAuthorized] = useState(false);
@@ -432,6 +506,7 @@ function SecurityPanel() {
   const [scan, setScan] = useState(null);
   const [error, setError] = useState(null);
   const [starting, setStarting] = useState(false);
+  const [reporting, setReporting] = useState(false);
   const pollRef = useRef(null);
 
   const running = scan && scan.status === "running";
@@ -492,6 +567,48 @@ function SecurityPanel() {
     }
   }
 
+  // Stopping removes the load from the target straight away; the scan then
+  // reports itself as failed with a message saying it was stopped.
+  async function stopScan() {
+    if (!scan?.id) return;
+    try {
+      await fetch(`/api/scan/${scan.id}/stop`, { method: "POST" });
+    } catch (e) {
+      setError(`Could not stop the scan: ${e.message}`);
+    }
+  }
+
+  // Fetched as a blob rather than opened as a plain link: a link would send the
+  // browser to a raw JSON error page if the scan is gone or unfinished, whereas
+  // this keeps the failure inside the interface.
+  async function downloadReport() {
+    if (!scan?.id) return;
+    setReporting(true);
+    setError(null);
+    try {
+      const res = await fetch(`/api/scan/${scan.id}/report.pdf`);
+      if (!res.ok) {
+        const data = await readJson(res).catch(() => ({}));
+        throw new Error(data.detail || `status ${res.status}`);
+      }
+      const blob = await res.blob();
+      const href = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = href;
+      a.download = `security-report-${(scan.url || "target").replace(/[^a-z0-9]+/gi, "-")}.pdf`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      // Released on the next tick so the download has started before the
+      // object URL is revoked.
+      setTimeout(() => URL.revokeObjectURL(href), 1000);
+    } catch (e) {
+      setError(`Could not generate the report: ${e.message}`);
+    } finally {
+      setReporting(false);
+    }
+  }
+
   const findings = scan?.findings || [];
   const summary = scan?.summary;
   const sevData = summary
@@ -524,7 +641,7 @@ function SecurityPanel() {
               disabled={running}
             >
               <strong>Static</strong>
-              <span>15 checks · no load generated · safe on production</span>
+              <span>17 checks · no load · safe on production</span>
             </button>
             <button
               className={`mode ${withLoad ? "active danger" : ""}`}
@@ -532,7 +649,7 @@ function SecurityPanel() {
               disabled={running}
             >
               <strong>Differential</strong>
-              <span>all 23 checks · generates load · finds what idle scans miss</span>
+              <span>All checks · generates load · idle vs. loaded</span>
             </button>
           </div>
         </div>
@@ -562,43 +679,39 @@ function SecurityPanel() {
         </label>
 
         <button className="linkish" onClick={() => setAdvanced(!advanced)}>
-          {advanced ? "− Hide" : "+ Show"} authenticated options
+          {advanced ? "Hide" : "Show"} authenticated options
         </button>
 
         {advanced && (
           <div className="advanced">
-            <p className="hint" style={{ marginTop: 0 }}>
-              Supply <strong>two accounts</strong> and the scanner can ask the same
-              question as two different people and compare the answers — which finds
-              access-control flaws without needing to know which paths are supposed
-              to be protected.
+            <p className="hint" style={{ margin: "0 0 12px" }}>
+              With two accounts the scanner sends the same request as each and compares
+              the answers — the only way to detect one user reading another's data.
             </p>
             <div className="field">
-              <label>Account 1 — an ordinary user's token</label>
+              <label>Account 1 token (ordinary user)</label>
               <input value={lowPriv} onChange={(e) => setLowPriv(e.target.value)} disabled={running} />
             </div>
             <div className="field">
-              <label>Account 2 — a second ordinary user (finds one user reading another's data)</label>
+              <label>Account 2 token (a second ordinary user)</label>
               <input value={peerTok} onChange={(e) => setPeerTok(e.target.value)} disabled={running} />
             </div>
             <div className="field">
-              <label>Admin token (optional — finds missing role checks)</label>
+              <label>Admin token (optional)</label>
               <input value={adminTok} onChange={(e) => setAdminTok(e.target.value)} disabled={running} />
             </div>
             {[lowPriv, peerTok, adminTok].filter((t) => t.trim()).length >= 2 ? (
               <div className="cmpnote on">
-                Identity comparison <strong>enabled</strong> — the same request will be
-                sent as each account and the answers compared.
+                Identity comparison <strong>enabled</strong>.
               </div>
             ) : (
               <div className="cmpnote off">
-                Identity comparison needs <strong>two</strong> accounts. Two ordinary
-                users is more useful than admin plus user: it detects one customer
-                reading another's data, which one account structurally cannot see.
+                Identity comparison needs <strong>two</strong> accounts. Two ordinary users
+                finds more than admin plus user.
               </div>
             )}
             <div className="field">
-              <label>Log-introspection endpoint (enables the logging check)</label>
+              <label>Log-introspection endpoint (optional)</label>
               <input
                 placeholder="/__truth"
                 value={auditEp}
@@ -632,6 +745,11 @@ function SecurityPanel() {
           <button className="primary" onClick={start} disabled={!canStart}>
             {starting ? "Starting…" : running ? "Scanning…" : withLoad ? "Run differential scan" : "Run static scan"}
           </button>
+          {running && (
+            <button className="ghost" onClick={stopScan}>
+              Stop
+            </button>
+          )}
         </div>
         {error && <div className="error">{error}</div>}
       </div>
@@ -650,25 +768,22 @@ function SecurityPanel() {
           </div>
           {scan.error && <div className="error">{scan.error}</div>}
 
-          {scan.stress_ratio != null && (
-            <div className={`stressbar ${scan.stress_effective ? "ok" : "weak"}`}>
-              <strong>
-                {scan.stress_effective
-                  ? "Load phase stressed the target"
-                  : "Load phase did NOT stress the target"}
-              </strong>
-              <span>
-                median response {scan.calm_median_ms?.toFixed(0)} ms idle →{" "}
-                {scan.loaded_median_ms?.toFixed(0)} ms under load ({scan.stress_ratio}×)
-              </span>
-              {!scan.stress_effective && (
+          {scan.load_evidence ? (
+            <LoadEvidence evidence={scan.load_evidence} />
+          ) : (
+            scan.stress_ratio != null && (
+              <div className={`stressbar ${scan.stress_effective ? "ok" : "weak"}`}>
+                <strong>
+                  {scan.stress_effective
+                    ? "Load phase stressed the target"
+                    : "Load phase did not stress the target"}
+                </strong>
                 <span>
-                  The under-load checks are <em>inconclusive</em>, not negative. Point the
-                  load at a path that makes the server work — a search or a data endpoint,
-                  not a static page — and raise concurrency.
+                  median response {scan.calm_median_ms?.toFixed(0)} ms idle →{" "}
+                  {scan.loaded_median_ms?.toFixed(0)} ms under load ({scan.stress_ratio}×)
                 </span>
-              )}
-            </div>
+              </div>
+            )
           )}
         </div>
       )}
@@ -677,17 +792,15 @@ function SecurityPanel() {
         <>
           <div className="tiles">
             {SEV_ORDER.map((s) => (
-              <div key={s} className="tile" style={{ borderTopColor: SEV[s] }}>
-                <div className="tile-n" style={{ color: SEV[s] }}>
+              <div key={s} className="tile">
+                <div className="tile-n" style={{ color: summary.by_severity?.[s] ? SEV[s] : "#a1a8b3" }}>
                   {summary.by_severity?.[s] || 0}
                 </div>
                 <div className="tile-l">{s}</div>
               </div>
             ))}
-            <div className="tile" style={{ borderTopColor: "#4f8cff" }}>
-              <div className="tile-n" style={{ color: "#4f8cff" }}>
-                {summary.differential}
-              </div>
+            <div className="tile">
+              <div className="tile-n">{summary.differential}</div>
               <div className="tile-l">under load</div>
             </div>
           </div>
@@ -701,10 +814,10 @@ function SecurityPanel() {
               </p>
               <ResponsiveContainer width="100%" height={200}>
                 <BarChart data={sevData} layout="vertical" margin={{ left: 20 }}>
-                  <CartesianGrid stroke={GRID} strokeDasharray="3 3" horizontal={false} />
+                  <CartesianGrid stroke={GRID} horizontal={false} />
                   <XAxis type="number" {...chartTheme.axis} allowDecimals={false} />
                   <YAxis type="category" dataKey="severity" width={70} {...chartTheme.axis} />
-                  <Tooltip {...chartTheme.tooltip} cursor={{ fill: "#1a2437" }} />
+                  <Tooltip {...chartTheme.tooltip} cursor={{ fill: "#f3f4f6" }} />
                   <Bar dataKey="count" name="findings" barSize={22}>
                     {sevData.map((d) => (
                       <Cell key={d.severity} fill={SEV[d.severity]} />
@@ -718,9 +831,7 @@ function SecurityPanel() {
           {(scan.discovered_endpoints?.length > 0 || scan.secrets_found?.length > 0) && (
             <div className="panel">
               <p className="chart-title">Discovery</p>
-              <p className="chart-sub">
-                read from the target's own JavaScript — the scanner configures itself
-              </p>
+              <p className="chart-sub">Read from the target's own JavaScript.</p>
               {scan.discovered_endpoints?.length > 0 && (
                 <>
                   <p className="hint">API endpoints found in the bundle</p>
@@ -753,15 +864,32 @@ function SecurityPanel() {
             </div>
           )}
 
+          {scan?.status === "completed" && (
+            <div className="panel reportbar">
+              <div>
+                <p className="chart-title" style={{ margin: 0 }}>Scan report</p>
+                <p className="chart-sub" style={{ margin: "2px 0 0" }}>
+                  PDF · {findings.length} finding{findings.length === 1 ? "" : "s"} with
+                  explanation, evidence and fix, plus scan coverage.
+                </p>
+              </div>
+              <button className="primary" onClick={downloadReport} disabled={reporting}>
+                {reporting ? "Generating…" : "Download PDF report"}
+              </button>
+            </div>
+          )}
+
           <div className="panel">
             <p className="chart-title">Findings ({findings.length})</p>
-            <p className="chart-sub">click any finding for evidence and the phase comparison</p>
-            {findings.length === 0 && (
-              <p className="hint">No findings. Every check that ran came back clean.</p>
-            )}
-            {findings.map((f) => (
-              <Finding key={f.id} f={f} />
-            ))}
+            <p className="chart-sub">Expand a finding for the explanation, evidence and phase comparison.</p>
+            <div className="findings">
+              {findings.length === 0 && (
+                <div className="empty">No findings. Every check that ran came back clean.</div>
+              )}
+              {findings.map((f) => (
+                <Finding key={f.id} f={f} />
+              ))}
+            </div>
           </div>
         </>
       )}
@@ -775,26 +903,39 @@ export default function App() {
   const [tab, setTab] = useState("load");
 
   return (
-    <div className="wrap">
-      <header>
-        <h1>Load, Performance &amp; Security Platform</h1>
-        <p>
-          Engine 1 ramps virtual users to find a site's breaking point. Engine 2 runs the
-          same security probes on the idle target and again at that breaking point — the
-          difference between the two is the finding.
-        </p>
-      </header>
+    <>
+      <div className="topbar">
+        <div className="brand">
+          <span className="mark" aria-hidden="true" />
+          Underload
+          <small>load &amp; security testing</small>
+        </div>
+        <nav className="nav">
+          <button className={tab === "load" ? "active" : ""} onClick={() => setTab("load")}>
+            Load test
+          </button>
+          <button className={tab === "sec" ? "active" : ""} onClick={() => setTab("sec")}>
+            Security scan
+          </button>
+        </nav>
+        <div className="meta">
+          <span><span className="dot" />local</span>
+          <span>v0.9</span>
+        </div>
+      </div>
 
-      <nav className="tabs">
-        <button className={tab === "load" ? "active" : ""} onClick={() => setTab("load")}>
-          Engine 1 · Load &amp; Performance
-        </button>
-        <button className={tab === "sec" ? "active" : ""} onClick={() => setTab("sec")}>
-          Engine 2 · Security
-        </button>
-      </nav>
+      <div className="wrap">
+        <div className="page-head">
+          <h1>{tab === "load" ? "Load test" : "Security scan"}</h1>
+          <p>
+            {tab === "load"
+              ? "Ramps concurrent users against the target and reports where it breaks."
+              : "Probes the target idle, then again at its breaking point. The difference is the finding."}
+          </p>
+        </div>
 
-      {tab === "load" ? <LoadTestPanel /> : <SecurityPanel />}
-    </div>
+        {tab === "load" ? <LoadTestPanel /> : <SecurityPanel />}
+      </div>
+    </>
   );
 }

@@ -145,9 +145,18 @@ class Finding:
     occurrences: int = 1
 
     def to_dict(self) -> dict[str, Any]:
+        # Explanations are attached at serialisation time rather than stored on
+        # the finding, so the detection rules stay about detection and the
+        # wording can be revised without touching them.
+        from .knowledge import explain
+
+        e = explain(self.id)
         return {
             "id": self.id,
             "title": self.title,
+            "what": e.what,
+            "why": e.why,
+            "fix": e.fix,
             "severity": self.severity.value,
             "severity_rank": self.severity.rank,
             "owasp": self.owasp,

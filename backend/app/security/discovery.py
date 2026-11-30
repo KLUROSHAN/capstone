@@ -27,7 +27,7 @@ SECRET_PATTERNS: list[tuple[str, str, re.Pattern[str]]] = [
     ("slack_token", "Slack token", re.compile(r"\bxox[abprs]-[0-9A-Za-z\-]{10,}\b")),
     ("github_token", "GitHub token", re.compile(r"\bgh[pousr]_[0-9A-Za-z]{36,}\b")),
     ("private_key", "Private key block", re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----")),
-    ("jwt", "Hard-coded JWT", re.compile(r"\beyJ[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{5,}\.[A-Za-z0-9_\-]{5,}\b")),
+    ("jwt", "JSON Web Token", re.compile(r"\beyJ[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{5,}\.[A-Za-z0-9_\-]{5,}\b")),
 ]
 
 # Assignments to variables whose name suggests a credential.
